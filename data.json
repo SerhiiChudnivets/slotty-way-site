@@ -2,9 +2,8 @@
   "name": "slotty-way.site",
   "site_name": "Slottyway Casino ™ – Oficjalna Strona w Polsce",
   "html_head": "",
-  "url": "slotty-way.site",
   "template": "tupchiy",
-  "language_code": "pl-PL",
+  "language_code": "pl",
   "allow_indexing": true,
   "redirect_404s_to_homepage": false,
   "use_www_version": false,
@@ -22,13 +21,70 @@
       "gptPrompt": "",
       "heroTitle": "упупув",
       "heroSubtitle": "grgged",
+      "heroBadge": null,
+      "ctaText": null,
+      "tagline": null,
       "heroImage": "/uploads/e17574bda4c1bdcf2a8816f8db910364.webp",
       "template": "landing",
       "isHomepage": false,
       "order": 0,
       "lang": "pl-PL",
       "faqTitle": "фаааак",
+      "popupText": "Bonus do 6000 zł + 250 FS",
+      "popupLogo": "/uploads/8c18321862657781590b0746ddc7a260.webp",
       "sections": 4444,
+      "slots": [
+        {
+          "link": "/play/",
+          "logo": "/uploads/7f309e4bd8364293b39892b0ab560ff8.webp",
+          "name": "Sweet Bonanza Dice",
+          "Name": "Sweet Bonanza Dice"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/dffb88a97c98bd864a4e5286f7df7954.webp",
+          "name": "Sugar Rush 1000",
+          "Name": "Sugar Rush 1000"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/4f9ceb4e69160e7efd56c7573c76cc93.webp",
+          "name": "Big Bass Splash",
+          "Name": "Big Bass Splash"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/ef1c268a1cfc04ac79c45cf3a2ae8281.webp",
+          "name": "Aviator",
+          "Name": "Aviator"
+        }
+      ],
+      "bonuses": [
+        {
+          "link": "/play/",
+          "logo": "/uploads/98bf63a0b9ca0cf1c87286905ea2b555.webp",
+          "name": "Witamy Rekin - 240% Do 2500€",
+          "Name": "Witamy Rekin - 240% Do 2500€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/0daf49de2f2c8cf81e367d13de4278e1.webp",
+          "name": "Bonus Szalonej Środy - 40% Do 250€",
+          "Name": "Bonus Szalonej Środy - 40% Do 250€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/26ba75affd98c8e69e065490e0508600.webp",
+          "name": "Cyber Doładowanie - 50% Do 300€",
+          "Name": "Cyber Doładowanie - 50% Do 300€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/e27913ef5242da387bfb6e682202a938.webp",
+          "name": "Pływający Cashback - 20% Do 300€",
+          "Name": "Pływający Cashback - 20% Do 300€"
+        }
+      ],
       "faq": [
         {
           "answer": "rfhrshsrh",
@@ -39,9 +95,109 @@
           "question": "hbrshgs"
         }
       ],
+      "globalSlotSetId": null,
+      "globalReviewSetId": null,
       "websiteId": 108,
       "createdAt": {},
-      "updatedAt": {}
+      "updatedAt": {},
+      "globalSlotSet": null,
+      "globalReviewSet": null,
+      "popup_text": "Bonus do 6000 zł + 250 FS",
+      "popup_logo": "/uploads/8c18321862657781590b0746ddc7a260.webp"
+    },
+    {
+      "id": 292,
+      "title": "Slottyway Casino",
+      "slug": "en-gb/",
+      "content": "<h2>Introduction</h2>\n<p>Welcome to VeryWell Casino, where we focus on providing an exceptional gaming experience tailored for UK casino enthusiasts. Our commitment to quality, security, and player satisfaction sets us apart in the competitive online gaming landscape. In this article, we will delve into essential information about our casino, explore the games we offer, discuss bonuses available to players, and highlight our customer service. Whether you're a seasoned player or just starting your gaming journey, we have something for everyone.</p>\n\n<h2>Basic Information About VeryWell Casino</h2>\n<table>\n    <tr>\n        <th>Casino Name</th>\n        <td>VeryWell Casino</td>\n    </tr>\n    <tr>\n        <th>Casino Owner</th>\n        <td>VeryWell Gaming Ltd.</td>\n    </tr>\n    <tr>\n        <th>Date of Creation</th>\n        <td>2021</td>\n    </tr>\n    <tr>\n        <th>License</th>\n        <td>UK Gambling Commission</td>\n    </tr>\n    <tr>\n        <th>Number of Games</th>\n        <td>Over 1,500</td>\n    </tr>\n    <tr>\n        <th>Available Games</th>\n        <td>Slots, Table Games, Live Casino, Instant Games</td>\n    </tr>\n    <tr>\n        <th>Providers</th>\n        <td>NetEnt, Microgaming, Evolution Gaming, and more</td>\n    </tr>\n    <tr>\n        <th>Sports Betting</th>\n        <td>Available</td>\n    </tr>\n    <tr>\n        <th>Available Types of Bonuses</th>\n        <td>Welcome Bonus, Reload Bonuses, Cashback, Sports Betting Bonuses</td>\n    </tr>\n    <tr>\n        <th>Payment Methods</th>\n        <td>Visa, MasterCard, PayPal, Skrill, Neteller</td>\n    </tr>\n    <tr>\n        <th>Minimum Deposit</th>\n        <td>£10</td>\n    </tr>\n    <tr>\n        <th>Mobile App</th>\n        <td>Yes</td>\n    </tr>\n    <tr>\n        <th>Customer Service</th>\n        <td>24/7 Live Chat, Email Support</td>\n    </tr>\n</table>\n\n<h2>Pros and Cons</h2>\n<h3>Pros</h3>\n<ul>\n    <li>Diverse game selection with over 1,500 options</li>\n    <li>Robust welcome bonus and ongoing promotions</li>\n    <li>24/7 customer support available via live chat</li>\n    <li>Well-licensed by the UK Gambling Commission</li>\n</ul>\n\n<h3>Cons</h3>\n<ul>\n    <li>Limited payment methods for withdrawals</li>\n    <li>Some games may not be available in all regions</li>\n</ul>\n\n<h2>Bonuses at VeryWell Casino</h2>\n<h3>Welcome Bonus</h3>\n<p>Our welcome bonus is designed to give new players an exciting start. When you make your first deposit, you can receive a 100% match bonus up to £200, along with 50 free spins on selected slots.</p>\n\n<h3>Reload Bonuses</h3>\n<p>Existing players can enjoy reload bonuses on their second and third deposits, providing an additional 50% match bonus. This is a great way to keep the excitement going.</p>\n\n<h3>Cashback Bonuses</h3>\n<p>We offer a cashback program where players can receive up to 10% of their losses back each week, ensuring that even on tough weeks, players feel valued.</p>\n\n<h3>Sports Betting Bonuses</h3>\n<p>For our sports betting enthusiasts, we provide a special bonus for your first sports bet. If you lose your first bet, we will refund you up to £50.</p>\n\n<h3>Other Bonuses and Promotions</h3>\n<h4>Loyalty Program</h4>\n<p>Our loyalty program rewards regular players with points for every bet made. These points can be exchanged for bonuses, free spins, and exclusive rewards.</p>\n\n<h4>Tournaments</h4>\n<p>Join our monthly tournaments to compete against other players for a chance to win exciting prizes, including cash rewards and free spins.</p>\n\n<h2>Games at VeryWell Casino</h2>\n<h3>Slots</h3>\n<p>With a vast selection of over 1,200 slot games, players can enjoy popular titles from leading providers. Our slots range from classic fruit machines to the latest video slots featuring immersive graphics and exciting gameplay.</p>\n\n<h3>Table Games</h3>\n<p>Table game enthusiasts can indulge in a variety of options, including classic blackjack, roulette, baccarat, and poker. Each game offers multiple variants to cater to different player preferences.</p>\n\n<h3>Live Casino</h3>\n<p>Experience the thrill of a real casino from the comfort of your home with our live dealer games. Our live casino features professional dealers and a range of games, including live blackjack, roulette, and baccarat.</p>\n\n<h3>Instant Games (Crash Games)</h3>\n<p>For quick and easy gameplay, our instant games offer fast-paced entertainment, perfect for players looking for a quick gaming session.</p>\n\n<h3>Providers</h3>\n<p>We partner with top-notch game providers such as NetEnt, Microgaming, and Evolution Gaming to ensure our players have access to high-quality games with innovative features.</p>\n\n<h2>Sports Betting</h2>\n<p>VeryWell Casino also offers sports betting, allowing players to place wagers on a variety of sports, including football, basketball, and tennis. Our sports betting platform is user-friendly and features competitive odds.</p>\n\n<h2>Registration and Login</h2>\n<p>Creating an account at VeryWell Casino is straightforward. Simply visit our website, click on the 'Sign Up' button, and fill in the required information. Once registered, you can easily log in using your credentials.</p>\n\n<h2>Usability of the Website</h2>\n<p>Our website is designed with user experience in mind. The layout is intuitive, making it easy for players to navigate through games, promotions, and customer support. We ensure a seamless experience on both desktop and mobile devices.</p>\n\n<h2>Payment Methods</h2>\n<h3>Deposits</h3>\n<p>We accept various payment methods for deposits, including Visa, MasterCard, PayPal, Skrill, and Neteller. The minimum deposit amount is £10, and deposits are processed instantly.</p>\n\n<h3>Withdrawals</h3>\n<p>Withdrawals can be made using the same methods as deposits, with processing times varying by method. E-wallets generally offer the quickest withdrawal times, while bank transfers may take longer.</p>\n\n<h2>Mobile App</h2>\n<p>VeryWell Casino offers a mobile app that provides players with the freedom to enjoy their favorite games on the go. The app is compatible with both iOS and Android devices and features a similar interface to our desktop site, ensuring a consistent experience.</p>\n\n<h2>Responsible Gaming, License, Security</h2>\n<p>At VeryWell Casino, we prioritize responsible gaming. We provide players with tools to manage their gaming habits, including deposit limits and self-exclusion options. We are licensed by the UK Gambling Commission, ensuring adherence to strict regulations that promote fair play and player protection. Our platform uses advanced encryption technology to safeguard player information.</p>\n\n<h2>Customer Service</h2>\n<p>Our customer service team is available 24/7 to assist players with any inquiries or issues. Players can reach out via live chat or email, and we strive to respond promptly to ensure a satisfactory gaming experience.</p>\n\n<h2>Conclusion</h2>\n<p>VeryWell Casino stands out as a premier destination for UK casino gamers, offering a wide variety of games, generous bonuses, and robust customer support. Our commitment to responsible gaming and player security sets a solid foundation for a trustworthy gaming environment. Join us today and experience the excitement and rewards that come with playing at VeryWell Casino!</p>\n\n<meta title=\"VeryWell Casino: Your Premier UK Gaming Destination\" />\n<meta description=\"Explore VeryWell Casino, offering a vast selection of games, generous bonuses, and top-notch customer support. Join today for an exceptional gaming experience!\" />",
+      "seoTitle": "Slottyway Casino ™ – Oficjalna Strona w Polsce",
+      "seoDescription": "Odkryj Slottyway – najlepsze sloty, gry stołowe i kasyno na żywo w jednym miejscu. Slottyway bonus powitalny czeka od pierwszego depozytu. Dołącz teraz!",
+      "htmlHead": "",
+      "gptPrompt": "",
+      "heroTitle": "Slottyway Casino",
+      "heroSubtitle": "Bonus Powitalny w kasynie",
+      "heroBadge": "Najlepsze Kasyno Online: Bonus Powitalny, Turnieje VIP i Płatności w Złotych",
+      "ctaText": "Odbierz",
+      "tagline": "Bonus 200% do pierwszego depozytu",
+      "heroImage": "/uploads/e17574bda4c1bdcf2a8816f8db910364.webp",
+      "template": "homepage",
+      "isHomepage": false,
+      "order": 0,
+      "lang": "pl-PL",
+      "faqTitle": "FAQ",
+      "popupText": "Bonus do 6000 zł + 250 FS",
+      "popupLogo": "/uploads/8c18321862657781590b0746ddc7a260.webp",
+      "sections": null,
+      "slots": [
+        {
+          "link": "/play/",
+          "logo": "/uploads/7f309e4bd8364293b39892b0ab560ff8.webp",
+          "name": "Sweet Bonanza Dice",
+          "Name": "Sweet Bonanza Dice"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/dffb88a97c98bd864a4e5286f7df7954.webp",
+          "name": "Sugar Rush 1000",
+          "Name": "Sugar Rush 1000"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/4f9ceb4e69160e7efd56c7573c76cc93.webp",
+          "name": "Big Bass Splash",
+          "Name": "Big Bass Splash"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/ef1c268a1cfc04ac79c45cf3a2ae8281.webp",
+          "name": "Aviator",
+          "Name": "Aviator"
+        }
+      ],
+      "bonuses": [
+        {
+          "link": "/play/",
+          "logo": "/uploads/98bf63a0b9ca0cf1c87286905ea2b555.webp",
+          "name": "Witamy Rekin - 240% Do 2500€",
+          "Name": "Witamy Rekin - 240% Do 2500€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/0daf49de2f2c8cf81e367d13de4278e1.webp",
+          "name": "Bonus Szalonej Środy - 40% Do 250€",
+          "Name": "Bonus Szalonej Środy - 40% Do 250€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/26ba75affd98c8e69e065490e0508600.webp",
+          "name": "Cyber Doładowanie - 50% Do 300€",
+          "Name": "Cyber Doładowanie - 50% Do 300€"
+        },
+        {
+          "link": "/play/",
+          "logo": "/uploads/e27913ef5242da387bfb6e682202a938.webp",
+          "name": "Pływający Cashback - 20% Do 300€",
+          "Name": "Pływający Cashback - 20% Do 300€"
+        }
+      ],
+      "faq": [],
+      "globalSlotSetId": null,
+      "globalReviewSetId": null,
+      "websiteId": 108,
+      "createdAt": {},
+      "updatedAt": {},
+      "globalSlotSet": null,
+      "globalReviewSet": null,
+      "popup_text": "Bonus do 6000 zł + 250 FS",
+      "popup_logo": "/uploads/8c18321862657781590b0746ddc7a260.webp",
+      "hero_title": "Slottyway Casino",
+      "hero_subtitle": "Bonus Powitalny w kasynie",
+      "hero_image": "/uploads/e17574bda4c1bdcf2a8816f8db910364.webp",
+      "seo_title": "Slottyway Casino ™ – Oficjalna Strona w Polsce",
+      "seo_description": "Odkryj Slottyway – najlepsze sloty, gry stołowe i kasyno na żywo w jednym miejscu. Slottyway bonus powitalny czeka od pierwszego depozytu. Dołącz teraz!",
+      "faq_title": "FAQ",
+      "hero_badge": "Najlepsze Kasyno Online: Bonus Powitalny, Turnieje VIP i Płatności w Złotych",
+      "cta_text": "Odbierz"
     }
   ],
   "faq_schema": {
@@ -84,6 +240,7 @@
   },
   "seo_description": "Odkryj Slottyway – najlepsze sloty, gry stołowe i kasyno na żywo w jednym miejscu. Slottyway bonus powitalny czeka od pierwszego depozytu. Dołącz teraz!",
   "redirect_site": null,
+  "class_salt": null,
   "hero_title": "Slottyway Casino",
   "hero_subtitle": "Bonus Powitalny w kasynie",
   "hero_badge": "Najlepsze Kasyno Online: Bonus Powitalny, Turnieje VIP i Płatności w Złotych",
@@ -99,7 +256,8 @@
   "bonus_title": "Slottyway bonusy i promocje",
   "get_bonus_btn_text": "Odbierz bonus",
   "redirect_link": "/play/",
-  "subdomains": "pl",
+  "home_name": "Slottyway Casino",
+  "subdomains": null,
   "accent_color": "#d4af37",
   "main_background": "#0d1016",
   "secondary_background": "#000000",
@@ -139,43 +297,6 @@
     }
   ],
   "footer_menu": [
-    {
-      "link": "",
-      "label": "FAQQQ",
-      "submenu": [
-        {
-          "link": "/play/",
-          "label": "1",
-          "openInNewTab": false
-        },
-        {
-          "link": "/play/",
-          "label": "2",
-          "openInNewTab": false
-        },
-        {
-          "link": "",
-          "label": "3",
-          "openInNewTab": false
-        },
-        {
-          "link": "",
-          "label": "3",
-          "openInNewTab": false
-        },
-        {
-          "link": "",
-          "label": "4",
-          "openInNewTab": false
-        },
-        {
-          "link": "",
-          "label": "5",
-          "openInNewTab": false
-        }
-      ],
-      "openInNewTab": false
-    },
     {
       "link": "https://slotty-way.site/",
       "label": "lalala",
@@ -242,6 +363,7 @@
       "Name": "Pływający Cashback - 20% Do 300€"
     }
   ],
+  "Reviews": null,
   "FAQ": [
     {
       "answer": "Slottyway Casino oferuje szeroki wybór gier kasynowych, w tym automaty online, gry z krupierem na żywo oraz klasyczne gry stołowe, takie jak blackjack, ruletka i baccarat. Ponadto platforma udostępnia gry z jackpotami, video pokera oraz gry specjalne, które zapewniają różnorodne doświadczenia dla wszystkich graczy.",
@@ -260,8 +382,9 @@
       "question": "Czy mogę używać kryptowalut w Slottyway Casino?"
     }
   ],
-  "_generated_at": "2026-06-17T16:31:03.626Z",
+  "url": "slotty-way.site",
+  "_generated_at": "2026-12-14T15:21:36.745Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-06-17T16:31:04.189Z",
-  "_deploy_trigger": "9zgkiu"
+  "_last_deploy": "2026-12-14T15:21:39.426Z",
+  "_deploy_trigger": "fj1seo"
 }

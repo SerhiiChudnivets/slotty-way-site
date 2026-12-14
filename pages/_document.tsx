@@ -38,10 +38,12 @@ export default class MyDocument extends Document<CustomDocumentProps> {
         let lang = defaultLang
 
         const slugParam = ctx.query?.slug
-        const slug = Array.isArray(slugParam) ? slugParam[0] : slugParam
+        // [...slug] дає масив: ['meisjesnamen', 'amira'] → 'meisjesnamen/amira'
+        const normalizeSlug = (value: unknown) => String(value || '').replace(/^\/+|\/+$/g, '')
+        const slug = normalizeSlug(Array.isArray(slugParam) ? slugParam.join('/') : slugParam)
 
         if (slug && Array.isArray(data?.pages)) {
-            const currentPage = data.pages.find((page: any) => page?.slug === slug)
+            const currentPage = data.pages.find((page: any) => normalizeSlug(page?.slug) === slug)
             lang = currentPage?.lang || defaultLang || 'en'
         }
 

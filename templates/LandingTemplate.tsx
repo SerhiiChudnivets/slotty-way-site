@@ -5,6 +5,8 @@ interface MediaFile {
   id?: number
   name?: string
   url?: string
+  alt?: string
+  alternativeText?: string
 }
 
 interface ContentSection {
@@ -20,6 +22,8 @@ interface ContentSection {
 interface FooterImage {
   id?: number
   link?: string
+  alt?: string
+  image_alt?: string
   image?: string | MediaFile | MediaFile[] | null
 }
 
@@ -27,6 +31,8 @@ interface PageData {
   // Базові поля
   name: string
   html_head?: string
+  htmlHead?: string
+  htmlhead?: string
   url: string
   template?: string
   language_code: string
@@ -50,12 +56,13 @@ interface PageData {
   hero_image?: string | MediaFile | MediaFile[] | null
   hero_badge?: string
   cta_text?: string
-  logo?: { url: string; name?: string } | null
+  logo?: { url: string; name?: string; alt?: string; alternativeText?: string } | null
   accent_color?: string
   tagline?: string
   features_list?: string
   footer_text?: string
   popup_text?: string
+  popupText?: string
   faq_title?:string
   login_text?: string
   register_text?: string
@@ -63,12 +70,14 @@ interface PageData {
   bonus_title?: string
   get_bonus_btn_text?: string
   redirect_link?: string
+  home_name?: string
 
   // Колірні теми
   main_background?: string
   secondary_background?: string
   button_background?: string
   button_text?: string
+  button_text_color?: string
   text_color?: string
   color_highlight_text?: string
   color_main_btn_text?: string
@@ -97,6 +106,8 @@ interface SiteData {
   // Базові поля
   name: string
   html_head?: string
+  htmlHead?: string
+  htmlhead?: string
   url: string
   template?: string
   language_code: string
@@ -125,6 +136,7 @@ interface SiteData {
   features_list?: string
   footer_text?: string
   popup_text?: string
+  popupText?: string
   faq_title?:string
   login_text?: string
   register_text?: string
@@ -132,12 +144,14 @@ interface SiteData {
   bonus_title?: string
   get_bonus_btn_text?: string
   redirect_link?: string
+  home_name?: string
 
   // Колірні теми
   main_background?: string
   secondary_background?: string
   button_background?: string
   button_text?: string
+  button_text_color?: string
   text_color?: string
   color_highlight_text?: string
   color_main_btn_text?: string
@@ -207,7 +221,7 @@ const styles = `
   }
   .logo-image{
     width: 100%;
-    height: 60px;
+    height: 45px;
   }
   .logo-icon {
     width: 2rem;
@@ -224,6 +238,20 @@ const styles = `
   .header-buttons {
     display: flex;
     gap: 0.75rem;
+  }
+
+  .burger-button,
+  .nav-close {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: transparent;
+    color: var(--foreground);
+    cursor: pointer;
   }
 
   .btn {
@@ -249,7 +277,7 @@ const styles = `
 
   .btn-primary {
     background: var(--button-bg);
-    color: var(--primary-foreground);
+    color: var(--button-text-color);
   }
 
   .btn-primary:hover {
@@ -262,11 +290,6 @@ const styles = `
   }
 
   /* Navigation Styles */
-  .nav-content{
-    border-top: 1px solid var(--border);
-   
-  }
-  
   .nav-content li{
     list-style-type: none;
   }
@@ -276,7 +299,6 @@ const styles = `
     align-items: center;
     justify-content: center;
     gap: 2rem;
-    padding: 0.75rem 0;
     overflow-x: auto;
      color: var(--primary);
   }
@@ -423,7 +445,7 @@ const styles = `
   }
   
   .hero-background{
-    background: #00000070;
+    background: rgba(0, 0, 0, 0.75);
     padding: 1.5rem;
     border-radius: 1rem;
     margin-bottom:1rem;
@@ -441,8 +463,8 @@ const styles = `
 
   .hero-badge {
     display: inline-block;
-    background: color-mix(in srgb, var(--primary) 40%, transparent);
-    color: var(--muted-foreground);
+    background: rgba(0, 0, 0, 0.8);
+    color: var(--primary);
     padding: 0.25rem 1rem;
     border-radius: 9999px;
     font-size: 0.875rem;
@@ -475,7 +497,12 @@ const styles = `
   }
 
   .btn-hero {
+    background: var(--cta-bg);
     box-shadow: 0 0 30px hsla(var(--button-bg), 0.4);
+  }
+
+  .bonus-popup .color-main-btn {
+    background: var(--cta-bg);
   }
   
   .color-main-btn{
@@ -485,7 +512,7 @@ const styles = `
 
   /* Slots Section */
   .slots-section {
-    padding: 4rem 0;
+    padding: 2rem 0 4rem;
     background: var(--background);
   }
   
@@ -501,6 +528,7 @@ const styles = `
 }
 
   .section-title {
+    line-height: 1.25;
     text-align: center;
     font-size: 2rem;
     font-weight: 700;
@@ -592,7 +620,7 @@ const styles = `
 
   /* Bonuses Section */
   .bonuses-section {
-    padding: 4rem 0;
+    padding: 2rem 0 4rem;
     background: var(--secondary);
   }
 
@@ -674,16 +702,18 @@ const styles = `
   }
 
   .content-wrapper {
-    max-width: 56rem;
+    max-width: none;
     margin: 0 auto;
+    padding: 0 2rem; /* aligned with .slots-grid / .bonuses-grid */
     color: var(--foreground);
-    line-height: 1.8;
-    font-size: 1.125rem;
+    line-height: 1.5;
+    font-size: 1rem;
   }
 
   .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
+    line-height: 1.25;
     color: var(--primary);
-    margin: 2rem 0 1rem;
+    margin: 1.5rem 0 0.75rem;
     font-weight: 700;
     text-align: center;
   }
@@ -693,10 +723,10 @@ const styles = `
   .content-wrapper h3 { font-size: 1.5rem; }
 
   .content-wrapper p {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
     color: var(--muted-foreground);
-    line-height: 1.75rem;
-    font-size: 1.125rem;
+    line-height: 1.5;
+    font-size: 1rem;
     font-weight: 200;
   }
 
@@ -709,9 +739,17 @@ const styles = `
     opacity: 0.8;
   }
 
+  .content-wrapper img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0.5rem;
+  }
+
   .content-wrapper ul, .content-wrapper ol {
-    margin: 1.5rem 0;
-    padding-left: 2rem;
+    margin: 1rem 0;
+    padding-left: 1.25rem;
     color: var(--muted-foreground);
   }
 
@@ -719,7 +757,7 @@ const styles = `
     width: 100%;
     border-collapse: separate;
     border-spacing: 0;
-    margin: 1.5rem 0;
+    margin: 1rem 0;
     background: var(--background);
     border-radius: 10px;
     overflow: hidden;
@@ -761,7 +799,7 @@ const styles = `
  
 
   .content-wrapper li {
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.25rem;
   }
 
   .content-wrapper blockquote {
@@ -780,6 +818,7 @@ const styles = `
   } 
   
   .faq-title {
+    line-height: 1.25;
     font-size: 2rem;
     font-weight: 700;
     color: var(--primary);
@@ -1086,18 +1125,151 @@ const styles = `
     line-height: 1.7;
   }
 
+  /* Tablets: slots 2 per row instead of 3+1 */
+  @media (max-width: 1100px) {
+    .slots-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* Mobile: side paddings halved */
   @media (max-width: 768px) {
+    .container { padding: 0 0.5rem; }
+    .slots-grid, .bonuses-grid, .content-wrapper { padding: 0 1rem; }
+    .hero-background { padding: 1.5rem 0.75rem; }
+    .slider-btn-left { left: -0.5rem; }
+    .slider-btn-right { right: -0.5rem; }
+  }
+
+  @media (max-width: 768px) {
+    html,
+    body {
+      overflow-x: hidden;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      backdrop-filter: none;
+      z-index: 6000;
+    }
+
+    header + * {
+      margin-top: 150px;
+    }
+
+    .header-content {
+      position: relative;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 1rem 3.25rem 1rem;
+    }
+
+    .header-content .logo {
+      justify-content: center;
+    }
+
+    .header-buttons {
+      justify-content: center;
+      flex-wrap: wrap;
+      order: 2;
+    }
+
+    .burger-button {
+      display: flex;
+      position: absolute;
+      top: 1rem;
+      right: 0;
+      z-index: 1001;
+    }
+
+    .nav-bar {
+      position: fixed;
+      top: 0;
+      right: -100%;
+      bottom: 0;
+      width: min(82vw, 320px);
+      height: 100vh;
+      min-height: 100dvh;
+      max-height: 100dvh;
+      padding: 4.5rem 1.25rem 1.25rem;
+      background: color-mix(in srgb, var(--secondary) 92%, #000);
+      border-left: 1px solid var(--border);
+      box-shadow: -18px 0 40px rgba(0, 0, 0, 0.35);
+      transition: right 0.25s ease;
+      z-index: 5000;
+      isolation: isolate;
+      overflow-y: auto;
+    }
+
+    .nav-bar::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: color-mix(in srgb, var(--secondary) 92%, #000);
+      z-index: -1;
+    }
+
+    .nav-bar.open {
+      right: 0;
+    }
+
+    .nav-close {
+      display: flex;
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+    }
+
+    .nav-content {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      gap: 1rem;
+      overflow: visible;
+      position: relative;
+      z-index: 1;
+      background: color-mix(in srgb, var(--secondary) 92%, #000);
+    }
+
+    .menu-item {
+      width: 100%;
+    }
+
+    .nav-link {
+      width: 100%;
+      font-size: 1.05rem;
+    }
+
+    .submenu {
+      position: static;
+      min-width: 0;
+      margin-top: 0.5rem;
+      padding: 0 0 0 1rem;
+      background: transparent;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+
     .hero-title {
       font-size: 2.5rem;
     }
 
     .hero-section {
-      padding:2rem;
+      padding: 2rem 1rem;
     }
 
-    .slots-grid,
-    .bonuses-grid {
+    .slots-grid {
       grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bonuses-grid {
+      grid-template-columns: 1fr;
     }
     .bonus-card {
       min-height: 220px;
@@ -1113,7 +1285,7 @@ const styles = `
       padding: 1rem 0;
     }
     .popup-content .logo-image{
-      height: 45px;
+      height: 30px;
     }
     .popup-text {
       font-size: 0.775rem;
@@ -1140,6 +1312,14 @@ const styles = `
     .content-wrapper {
       font-size: 1rem;
     }
+
+    .content-wrapper img {
+      float: none !important;
+      margin: 1.25rem auto !important;
+      max-width: 100%;
+      height: auto;
+    }
+
     .faq-list, .section-title{
       width: 100%;
     }
@@ -1151,8 +1331,20 @@ const styles = `
 
 export default function LandingTemplate({ page, site }: { page: PageData; site: SiteData }) {
   const siteName = site.site_name || site.name
-  const data: PageData = require('../data.json')
-  const htmlHeadContent = page.html_head || '';
+  const data: SiteData = require('../data.json')
+  const getHtmlHeadContent = () => {
+    const pageSlug = page.slug?.replace(/^\/|\/$/g, '')
+    const sourcePage = Array.isArray(data.pages)
+        ? data.pages.find((item) => item.slug?.replace(/^\/|\/$/g, '') === pageSlug)
+        : undefined
+    const pageHtmlHead = [sourcePage?.htmlHead, sourcePage?.html_head, sourcePage?.htmlhead, page.htmlHead, page.html_head, page.htmlhead]
+        .find((value) => typeof value === 'string' && value.trim())
+    const dataHtmlHead = [data.html_head, data.htmlHead, data.htmlhead]
+        .find((value) => typeof value === 'string' && value.trim())
+
+    return pageHtmlHead || dataHtmlHead || ''
+  }
+  const htmlHeadContent = getHtmlHeadContent()
   const extractMetaDescription = (html: string): string => {
     if (!html) return ''
     const descriptionMatch =
@@ -1166,39 +1358,71 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
   // Функція для парсингу htmlHeadContent
   const renderHeadTags = (html: string) => {
-    if (typeof document === 'undefined') return null;
+    const normalizeAttributeName = (name: string) => {
+      if (name === 'charset') return 'charSet'
+      if (name === 'http-equiv') return 'httpEquiv'
+      if (name === 'crossorigin') return 'crossOrigin'
+      return name
+    }
 
-    const temp = document.createElement('div');
-    temp.innerHTML = html;
+    const parseAttributes = (source: string) => {
+      const attrs: Record<string, string | boolean> = {}
+      const attrRegex = /([\w:-]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+)))?/g
+      let match: RegExpExecArray | null
 
-    return Array.from(temp.children).map((child, i) => {
-      if (!(child instanceof HTMLElement)) return null;
+      while ((match = attrRegex.exec(source)) !== null) {
+        const name = normalizeAttributeName(match[1].toLowerCase())
+        attrs[name] = match[2] ?? match[3] ?? match[4] ?? true
+      }
 
-      const tagName = child.tagName.toLowerCase();
-      const attributes = Array.from(child.attributes) as Attr[];
+      return attrs
+    }
+
+    const tags: React.ReactNode[] = []
+    const seenHeadTags = new Set<string>()
+    const tagRegex = /<script\b([^>]*)>([\s\S]*?)<\/script>|<(meta|link)\b([^>]*)\/?>/gi
+    let match: RegExpExecArray | null
+
+    while ((match = tagRegex.exec(html)) !== null) {
+      const isScript = match[1] !== undefined
+      const tagName = isScript ? 'script' : match[3]?.toLowerCase()
+      const attrs = parseAttributes(isScript ? match[1] : match[4])
+      const key = tags.length
 
       if (tagName === 'meta') {
-        const metaName = child.getAttribute('name')?.toLowerCase()
-        if (metaName === 'description') return null
-        return <meta key={i} {...Object.fromEntries(attributes.map(a => [a.name, a.value]))} />;
+        const metaName = typeof attrs.name === 'string' ? attrs.name.toLowerCase() : ''
+        const metaProperty = typeof attrs.property === 'string' ? attrs.property.toLowerCase() : ''
+        const metaHttpEquiv = typeof attrs.httpEquiv === 'string' ? attrs.httpEquiv.toLowerCase() : ''
+        const metaContent = typeof attrs.content === 'string' ? attrs.content.toLowerCase() : ''
+        const metaKey = metaName || metaProperty || metaHttpEquiv || (attrs.charSet ? 'charset' : '')
+        const metaDedupKey = metaKey ? `meta:${metaKey}:${metaContent}` : `meta:${key}`
+        if (metaName === 'description') continue
+        if (seenHeadTags.has(metaDedupKey)) continue
+        seenHeadTags.add(metaDedupKey)
+        tags.push(<meta key={metaDedupKey} {...attrs} />)
       }
 
       if (tagName === 'link') {
-        return <link key={i} {...Object.fromEntries(attributes.map(a => [a.name, a.value]))} />;
+        const linkRel = typeof attrs.rel === 'string' ? attrs.rel.toLowerCase() : ''
+        const linkHreflang = typeof attrs.hrefLang === 'string' ? attrs.hrefLang : typeof attrs.hreflang === 'string' ? attrs.hreflang : ''
+        const linkKey = linkRel === 'canonical' ? 'link:canonical' : `link:${linkRel}:${linkHreflang.toLowerCase()}:${attrs.href || key}`
+        if (seenHeadTags.has(linkKey)) continue
+        seenHeadTags.add(linkKey)
+        tags.push(<link key={linkKey} {...attrs} />)
       }
 
       if (tagName === 'script') {
-        return (
+        tags.push(
             <script
-                key={i}
-                {...Object.fromEntries(attributes.map(a => [a.name, a.value]))}
-                dangerouslySetInnerHTML={{ __html: child.innerHTML }}
+                key={key}
+                {...attrs}
+                dangerouslySetInnerHTML={{ __html: match[2] || '' }}
             />
-        );
+        )
       }
+    }
 
-      return null;
-    });
+    return tags
   };
 
 
@@ -1206,17 +1430,24 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
   const mainBackground = data.main_background || '#1a202c' // default dark blue
   const secondaryBackground = data.secondary_background || '#2d3748' // default darker blue
   const buttonBackground = data.button_background || '#f59e0b' // default amber
+  const ctaBackground = data.cta_background || buttonBackground
   const buttonText = data.button_text || '#1a202c' // default dark
+  const buttonTextColor = data.button_text_color || data.button_text || '#1a202c'
   const textColor = data.text_color || '#f7fafc' // default light
   const colorHighlightText = data.color_highlight_text || '#f59e0b'
   const colorMainBtnText = data.color_main_btn_text || 'fff'
 
   const heroTitle = page.heroTitle || page.hero_title || data.heroTitle || data.hero_title || 'Get 200% Bonus'
   const heroSubtitle = page.heroSubtitle || page.hero_subtitle || data.heroSubtitle || data.hero_subtitle || 'Up to €1,000 + 100 Free Spins'
-  const heroBadge = page.hero_badge || data.hero_badge || '🎰 Welcome Bonus'
+  const pageHeroBadge = Object.prototype.hasOwnProperty.call(page, 'heroBadge') ? page.heroBadge : page.hero_badge
+  const heroBadge = typeof pageHeroBadge === 'string' ? pageHeroBadge.trim() : ''
   const ctaText = data.cta_text || 'Play Now'
   const [showPopup, setShowPopup] = useState(false)
-  const popupText = data.popup_text || '🎁 Welcome Bonus: 100% up to $500 + 200 Free Spins!'
+  const [isPopupDismissed, setIsPopupDismissed] = useState(false)
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
+  const pagePopupText = [page.popupText, page.popup_text].find((value) => typeof value === 'string' && value.trim())
+  const dataPopupText = [data.popupText, data.popup_text].find((value) => typeof value === 'string' && value.trim())
+  const popupText = pagePopupText || dataPopupText || '🎁 Welcome Bonus: 100% up to $500 + 200 Free Spins!'
   // New variable
   const normalizeUrl = (url?: string) => {
     if (!url) return '#'
@@ -1236,6 +1467,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
   const getBonusBtn = data.get_bonus_btn_text || 'Get Bonus'
   const redirectLink = data.redirect_link || ''
   const showBreadcrumbs = data.breadcrumbs === true
+  const homeBreadcrumbName = data.home_name || 'Home'
   const formatBreadcrumbTitle = () => {
     const fallback = page.slug
         ? page.slug.replace(/^\/|\/$/g, '').replace(/[-_]+/g, ' ')
@@ -1265,21 +1497,23 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
       --border: ${colorHighlightText}33; /* with opacity */
       --radius: 0.5rem;
       --button-bg: ${buttonBackground};
+      --cta-bg: ${ctaBackground};
       --button-text: ${buttonText};
+      --button-text-color: ${buttonTextColor};
       --color-main-btn: ${colorMainBtnText};
     }
   `;
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > window.innerHeight * 0.5) {
+      if (!isPopupDismissed && window.scrollY > window.innerHeight * 0.5) {
         setShowPopup(true)
       }
     }
 
     window.addEventListener('scroll', handleScroll)
     return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
+  }, [isPopupDismissed])
 
   const getMediaUrl = (media?: MediaFile | MediaFile[] | string) => {
     if (!media) return ''
@@ -1288,10 +1522,18 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
     if (typeof media === 'object' && 'url' in media) return media.url || ''
     return ''
   }
+  const getMediaAlt = (media?: MediaFile | MediaFile[] | string | null, fallback = '') => {
+    if (!media) return fallback
+    if (typeof media === 'string') return fallback
+    if (Array.isArray(media)) return getMediaAlt(media[0], fallback)
+    return media.alt || media.alternativeText || media.name || fallback
+  }
+  const processedContent = page.content || ''
   const footerImages = (Array.isArray(data.footer_images) ? data.footer_images : data.footerImages || [])
-      .map((item) => ({
+      .map((item, index) => ({
         ...item,
         imageUrl: getMediaUrl(item.image || undefined),
+        imageAlt: item.alt || item.image_alt || getMediaAlt(item.image || undefined, `Footer certification ${index + 1}`),
       }))
       .filter((item) => item.imageUrl)
 
@@ -1319,16 +1561,63 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
           <div className="header-content">
             <div className="logo">
               <a href={normalizeUrl(urlSite)}>
-                <img src={getMediaUrl(data.logo)} alt={siteName} className="logo-image"/>
+                <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="logo-image"/>
               </a>
             </div>
+            <nav className={`nav-bar ${isMobileMenuOpen ? 'open' : ''}`}>
+              <button
+                  type="button"
+                  className="nav-close"
+                  aria-label="Close menu"
+                  onClick={() => setIsMobileMenuOpen(false)}
+              >
+                <svg width="22" height="22" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              </button>
+              <ul className="nav-content">
+                {data.header_menu && data.header_menu.length > 0 ? (
+                    data.header_menu.map((item, index) => (
+                        <li key={item.id || index} className="menu-item">
+                          <a
+                              href={item.link && item.link.trim() ? item.link : redirectLink}
+                              className="nav-link"
+                          >
+                            {item.label}
+                            {item.submenu && item.submenu.length > 0 && (
+                                <span className="menu-arrow">▼</span>
+                            )}
+                          </a>
+                          {item.submenu && item.submenu.length > 0 && (
+                              <div className="submenu">
+                                {item.submenu.map((subitem, subindex) => (
+                                    <a
+                                        key={subitem.id || subindex}
+                                        href={subitem.link && subitem.link.trim() ? subitem.link : redirectLink}
+                                    >
+                                      {subitem.label}
+                                    </a>
+                                ))}
+                              </div>
+                          )}
+                        </li>
+                    ))
+                ) : (
+                    <>
+                      <li><a href="#home" className="nav-link">Home</a></li>
+                      <li><a href="#slots" className="nav-link">Slots</a></li>
+                      <li><a href="#bonuses" className="nav-link">Bonuses</a></li>
+                    </>
+                )}
+              </ul>
+            </nav>
             <div className="header-buttons">
               {loginText && (
                   <button
                       className="btn btn-outline"
                       onClick={() => {
                         const link = redirectLink ? redirectLink : '/';
-                        window.open(link, '_blank');
+                        window.location.href = link;
                       }}
                   >
                     {loginText}
@@ -1340,65 +1629,33 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                       className="btn btn-primary"
                       onClick={() => {
                         const link = redirectLink ? redirectLink : '/';
-                        window.open(link, '_blank');
+                        window.location.href = link;
                       }}
                   >
                     {registerText}
                   </button>
               )}
             </div>
+            <button
+                type="button"
+                className="burger-button"
+                aria-label="Open menu"
+                aria-expanded={isMobileMenuOpen}
+                onClick={() => setIsMobileMenuOpen(true)}
+            >
+              <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
           </div>
         </div>
-        <nav className="nav-bar">
-        <div className="container">
-          <ul className="nav-content">
-            {data.header_menu && data.header_menu.length > 0 ? (
-                data.header_menu.map((item, index) => (
-                    <li key={item.id || index} className="menu-item">
-                      <a
-                          href={item.link && item.link.trim() ? item.link : redirectLink}
-                          className="nav-link"
-                          target={item.open_in_new_tab ? '_blank' : '_self'}
-                          rel={item.open_in_new_tab ? 'noopener noreferrer' : undefined}
-                      >
-                        {item.label}
-                        {item.submenu && item.submenu.length > 0 && (
-                            <span className="menu-arrow">▼</span>
-                        )}
-                      </a>
-                      {item.submenu && item.submenu.length > 0 && (
-                          <div className="submenu">
-                            {item.submenu.map((subitem, subindex) => (
-                                <a
-                                    key={subitem.id || subindex}
-                                    href={subitem.link && subitem.link.trim() ? subitem.link : redirectLink}
-                                    target={subitem.open_in_new_tab ? '_blank' : '_self'}
-                                    rel={subitem.open_in_new_tab ? 'noopener noreferrer' : undefined}
-                                >
-                                  {subitem.label}
-                                </a>
-                            ))}
-                          </div>
-                      )}
-                    </li>
-                ))
-            ) : (
-                <>
-                  <li><a href="#home" className="nav-link">Home</a></li>
-                  <li><a href="#slots" className="nav-link">Slots</a></li>
-                  <li><a href="#bonuses" className="nav-link">Bonuses</a></li>
-                </>
-            )}
-          </ul>
-        </div>
-        </nav>
       </header>
 
       {showBreadcrumbs && (
           <section className="breadcrumbs-section" aria-label="Breadcrumb">
             <div className="container">
               <nav className="breadcrumbs">
-                <a href="/">Home</a>
+                <a href="/">{homeBreadcrumbName}</a>
                 <span className="breadcrumbs-separator">{'\u00bb'}</span>
                 <span className="breadcrumbs-current">{currentPageTitle}</span>
               </nav>
@@ -1421,7 +1678,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
         <div className="hero-overlay"></div>
         <div className="container">
           <div className="hero-content">
-            <span className="hero-badge">{heroBadge}</span>
+            {heroBadge && <span className="hero-badge">{heroBadge}</span>}
             <div className="hero-background">
               <h1 className="hero-title">
                 <span className="hero-accent">{heroTitle}</span>
@@ -1435,7 +1692,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                 className="btn btn-primary btn-lg btn-hero color-main-btn"
                 onClick={() => {
                   const link = redirectLink ? redirectLink : '/';
-                  window.open(link, '_blank');
+                  window.location.href = link;
                 }}
             >
               {ctaText}
@@ -1447,10 +1704,10 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
 
       {/* Custom Content Section */}
-      {page.content && (
+      {processedContent && (
           <section className="content-section">
             <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: page.content }} />
+              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: processedContent }} />
             </div>
           </section>
       )}
@@ -1524,7 +1781,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
             <div className="footer-top">
               <div className="logo">
                 <a href={normalizeUrl(urlSite)}>
-                  <img src={getMediaUrl(data.logo)} alt={siteName} className="logo-image"/>
+                  <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="logo-image"/>
                 </a>
               </div>
 
@@ -1535,10 +1792,12 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                             key={item.id || index}
                             href={item.link || '#'}
                             className="footer-certification-link"
+                            target="_blank"
+                            rel="nofollow"
                         >
                           <img
                               src={item.imageUrl}
-                              alt={`Footer certification ${index + 1}`}
+                              alt={item.imageAlt}
                               className="footer-certification-image"
                           />
                         </a>
@@ -1563,8 +1822,6 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                           <a
                               href={item.link && item.link.trim() ? item.link : redirectLink}
                               className="footer-link"
-                              target={(item.open_in_new_tab || item.openInNewTab) ? '_blank' : '_self'}
-                              rel={(item.open_in_new_tab || item.openInNewTab) ? 'noopener noreferrer' : undefined}
                           >
                             {item.label}
                           </a>
@@ -1574,8 +1831,6 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                                     <a
                                         key={subitem.id || subindex}
                                         href={subitem.link && subitem.link.trim() ? subitem.link : redirectLink}
-                                        target={(subitem.open_in_new_tab || subitem.openInNewTab) ? '_blank' : '_self'}
-                                        rel={(subitem.open_in_new_tab || subitem.openInNewTab) ? 'noopener noreferrer' : undefined}
                                     >
                                       {subitem.label}
                                     </a>
@@ -1605,7 +1860,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                 <div className="logo">
                   <img
                       src={getMediaUrl(data.popup_logo)}
-                      alt="Logo"
+                      alt={getMediaAlt(data.popup_logo, 'Logo')}
                       className="logo-image"
                   />
                 </div>
@@ -1617,12 +1872,18 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                   className="btn btn-primary color-main-btn"
                   onClick={() => {
                     const link = redirectLink ? redirectLink : '/';
-                    window.open(link, '_blank');
+                    window.location.href = link;
                   }}
               >
                 {getBonusBtn}
               </button>
-              <button className="btn-close" onClick={() => setShowPopup(false)}>
+              <button
+                  className="btn-close"
+                  onClick={() => {
+                    setShowPopup(false)
+                    setIsPopupDismissed(true)
+                  }}
+              >
                 <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
