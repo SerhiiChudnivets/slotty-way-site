@@ -191,7 +191,7 @@ const styles = `
     line-height: 1.6;
   }
 
-  .container {
+  .jgpd94zrkdy8 {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 1rem;
@@ -207,19 +207,19 @@ const styles = `
    
   }
 
-  .header-content {
+  .nqfy06fmtxch {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 1rem 0;
   }
   
-  .logo {
+  .thg3phiv4c4s {
     display: flex;
     align-items: center;
     gap: 0.5rem;
   }
-  .logo-image{
+  .vroih9ahmzra{
     width: 100%;
     height: 45px;
   }
@@ -229,19 +229,19 @@ const styles = `
     color: var(--button-bg);
   }
 
-  .logo-text {
+  .b6wqruuftidr {
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--button-bg);
   }
 
-  .header-buttons {
+  .mo18wincxiyz {
     display: flex;
     gap: 0.75rem;
   }
 
-  .burger-button,
-  .nav-close {
+  .w381yadkexzv,
+  .pyfr1ju4utq8 {
     display: none;
     align-items: center;
     justify-content: center;
@@ -254,7 +254,7 @@ const styles = `
     cursor: pointer;
   }
 
-  .btn {
+  .gcjfsps7iwou {
     padding: 0.5rem 1.5rem;
     font-weight: 600;
     border-radius: calc(var(--radius) * 1);
@@ -264,37 +264,37 @@ const styles = `
     font-size: 0.95rem;
   }
 
-  .btn-outline {
+  .tlngn7c0e92z {
     background: transparent;
     border: 1px solid var(--primary);
     color: var(--primary);
   }
 
-  .btn-outline:hover {
+  .tlngn7c0e92z:hover {
     background: var(--primary);
     color: var(--primary-foreground);
   }
 
-  .btn-primary {
+  .mxkefosta2o0 {
     background: var(--button-bg);
     color: var(--button-text-color);
   }
 
-  .btn-primary:hover {
+  .mxkefosta2o0:hover {
     opacity: 0.9;
   }
 
-  .btn-lg {
+  .kl1ws7hflv1f {
     padding: 1rem 2rem;
     font-size: 1.125rem;
   }
 
   /* Navigation Styles */
-  .nav-content li{
+  .at8kehj0f1vo li{
     list-style-type: none;
   }
 
-  .nav-content {
+  .at8kehj0f1vo {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -303,11 +303,11 @@ const styles = `
      color: var(--primary);
   }
 
-  .menu-item {
+  .rumt78cymhix {
     position: relative;
   }
 
-  .nav-link {
+  .mdez9yu03j7h {
     color: var(--muted-foreground);
     text-decoration: none;
     font-weight: 500;
@@ -318,20 +318,20 @@ const styles = `
     gap: 0.25rem;
   }
 
-  .nav-link:hover {
+  .mdez9yu03j7h:hover {
     color: var(--primary);
   }
 
-  .menu-arrow {
+  .zno7qct207yq {
     font-size: 10px;
     transition: transform 0.3s;
   }
 
-  .menu-item:hover .menu-arrow {
+  .rumt78cymhix:hover .zno7qct207yq {
     transform: rotate(180deg);
   }
 
-  .submenu {
+  .yryv0orlym8e {
     position: absolute;
     top: 100%;
     left: 0;
@@ -348,13 +348,13 @@ const styles = `
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
 
-  .menu-item:hover .submenu {
+  .rumt78cymhix:hover .yryv0orlym8e {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
   }
 
-  .submenu a {
+  .yryv0orlym8e a {
     display: block;
     color: var(--muted-foreground);
     text-decoration: none;
@@ -363,29 +363,29 @@ const styles = `
     white-space: nowrap;
   }
 
-  .submenu a:hover {
+  .yryv0orlym8e a:hover {
     background: var(--accent);
     color: var(--primary);
   }
 
-  footer .nav-content {
+  footer .at8kehj0f1vo {
     padding: 1rem 0;
     font-size: 0.875rem;
   }
 
-  footer .nav-link {
+  footer .mdez9yu03j7h {
     font-size: 0.875rem;
   }
 
 
   /* Hero Banner Styles */
-  .breadcrumbs-section {
+  .yrz4csol7tkc {
     background: var(--background);
     color: var(--foreground);
     padding: 1rem 0 0;
   }
 
-  .breadcrumbs {
+  .l6e5b4pc99pf {
     display: flex;
     align-items: center;
     gap: 0.65rem;
@@ -395,22 +395,22 @@ const styles = `
     line-height: 1.5;
   }
 
-  .breadcrumbs a {
+  .l6e5b4pc99pf a {
     color: var(--primary);
     text-decoration: none;
     transition: color 0.2s ease;
   }
 
-  .breadcrumbs a:hover {
+  .l6e5b4pc99pf a:hover {
     color: color-mix(in srgb, var(--primary) 82%, #000);
   }
 
-  .breadcrumbs-separator,
-  .breadcrumbs-current {
+  .aiclsopeybau,
+  .hh08wbc0d3nn {
     color: var(--foreground);
   }
 
-  .hero-section {
+  .gf2t35pg7vm5 {
     position: relative;
     width: 100%;
     height: auto;
@@ -420,7 +420,7 @@ const styles = `
     background-position: center center; 
   }
 
-  .hero-bg {
+  .xqa5vx2h5z79 {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -428,13 +428,13 @@ const styles = `
     object-fit: cover;
   }
 
-  .hero-overlay {
+  .xx22hz0y1oyd {
     position: absolute;
     inset: 0;
     
   }
   
-  .header__gradient { 
+  .uffjqndq2en0 { 
     position: absolute;
     background: linear-gradient(180deg, rgba(25, 25, 25, 0.00) 0%, #191919 100%); 
     height: 30px;
@@ -444,14 +444,14 @@ const styles = `
     z-index: 1; 
   }
   
-  .hero-background{
+  .xxcbp53situa{
     background: rgba(0, 0, 0, 0.75);
     padding: 1.5rem;
     border-radius: 1rem;
     margin-bottom:1rem;
   }
 
-  .hero-content {
+  .p5ltb43wwdsh {
     position: relative;
     height: 100%;
     display: flex;
@@ -461,7 +461,7 @@ const styles = `
   }
  
 
-  .hero-badge {
+  .td1c1okoaypp {
     display: inline-block;
     background: rgba(0, 0, 0, 0.8);
     color: var(--primary);
@@ -473,7 +473,7 @@ const styles = `
     width: fit-content;
   }
 
-  .hero-title {
+  .wdl7888b1tex {
     font-size: 3.5rem;
     font-weight: 700;
     color: var(--primary);
@@ -481,42 +481,42 @@ const styles = `
     line-height: 1.1;
   }
 
-  .hero-accent {
+  .jzf5se4f571m {
    
   }
 
-  .hero-subtitle {
+  .momrugsomqoq {
     font-size: 1.25rem;
     color: var(--primary);
     margin-bottom: 0.5rem;
   }
 
-  .hero-description {
+  .gayc5k5zidco {
     color: var(--muted-foreground);
     margin-bottom: 2rem;
   }
 
-  .btn-hero {
+  .yda7m724aisr {
     background: var(--cta-bg);
     box-shadow: 0 0 30px hsla(var(--button-bg), 0.4);
   }
 
-  .bonus-popup .color-main-btn {
+  .ogt5sa4bo6n8 .gsdj66txonus {
     background: var(--cta-bg);
   }
   
-  .color-main-btn{
+  .gsdj66txonus{
      color: var(--color-main-btn);
      box-shadow: 0 0 10px var(--primary);
   }
 
   /* Slots Section */
-  .slots-section {
+  .mychxe3anopk {
     padding: 2rem 0 4rem;
     background: var(--background);
   }
   
- .slot-background {
+ .rlcgdmtbldtn {
     background: #00000070;
     display: flex;
     flex-direction: column;
@@ -527,7 +527,7 @@ const styles = `
     border-radius: 1rem;
 }
 
-  .section-title {
+  .okzrnktoy652 {
     line-height: 1.25;
     text-align: center;
     font-size: 2rem;
@@ -536,11 +536,11 @@ const styles = `
     margin-bottom: 2rem;
   }
 
-  .slider-container {
+  .cyjmmzbpdnm1 {
     position: relative;
   }
 
-  .slider-btn {
+  .lkt4l48ufhcr {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
@@ -553,31 +553,31 @@ const styles = `
     transition: all 0.3s;
   }
 
-  .slider-btn:hover {
+  .lkt4l48ufhcr:hover {
     background: var(--secondary);
   }
 
-  .slider-btn:disabled {
+  .lkt4l48ufhcr:disabled {
     opacity: 0.3;
     cursor: not-allowed;
   }
 
-  .slider-btn-left {
+  .uo0xtkb0bwi4 {
     left: -1rem;
   }
 
-  .slider-btn-right {
+  .xgu7xu214h91 {
     right: -1rem;
   }
 
-  .slots-grid {
+  .f8frbfkxtb70 {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1rem;
     padding: 0 2rem;
   }
 
-  .slot-card {
+  .ap9kfwdkfrfm {
     position: relative;
     border-radius: 0.75rem;
     overflow: hidden;
@@ -585,17 +585,17 @@ const styles = `
     transition: transform 0.3s;
   }
 
-  .slot-card:hover {
+  .ap9kfwdkfrfm:hover {
     transform: scale(1.05);
   }
 
-  .slot-image {
+  .xf3zn4yyv2fn {
     width: 100%;
     aspect-ratio: 1;
     object-fit: cover;
   }
 
-  .slot-overlay {
+  .xaq3v8fs4zfo {
     position: absolute;
     inset: 0;
     background: hsla(var(--background), 0.8);
@@ -608,30 +608,30 @@ const styles = `
     gap: 0.75rem;
   }
 
-  .slot-card:hover .slot-overlay {
+  .ap9kfwdkfrfm:hover .xaq3v8fs4zfo {
     opacity: 1;
   }
 
-  .slot-name {
+  .wrap50yniblh {
     color: var(--primary);
     font-weight: 700;
     font-size: 1.125rem;
   }
 
   /* Bonuses Section */
-  .bonuses-section {
+  .d4usnrz7lu2i {
     padding: 2rem 0 4rem;
     background: var(--secondary);
   }
 
-  .bonuses-grid {
+  .rotdhozy576h {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1rem;
     padding: 0 2rem;
   }
 
-  .bonus-card {
+  .i2w20j8w8igk {
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -641,18 +641,18 @@ const styles = `
     transition: all 0.3s;
     background: var(--background);
   }
-  .bonus-card img{
+  .i2w20j8w8igk img{
     max-width: 100%;
     max-height: 80px;
     object-fit: cover;
   }
 
-  .bonus-card:hover {
+  .i2w20j8w8igk:hover {
     border-color: var(--primary);
     box-shadow: 0 0 20px hsla(var(--primary), 0.2);
   }
 
-  .bonus-header {
+  .ljb0dbg5lc70 {
     height: 6rem;
     display: flex;
     align-items: center;
@@ -660,13 +660,13 @@ const styles = `
     background: #00000070;
   }
 
-  .bonus-icon {
+  .fv6aftrzgg5k {
     width: 3rem;
     height: 3rem;
     color: white;
   }
 
-  .bonus-content {
+  .jo17flneep0x {
     padding: 1rem;
     display: flex;
     flex-direction: column;
@@ -676,7 +676,7 @@ const styles = `
     border-radius: 0 0 0.75rem 0.75rem;
   }
 
-  .bonus-name {
+  .nehw472rzmez {
     color: var(--primary);
     font-weight: 700;
     font-size: 1.125rem;
@@ -690,27 +690,27 @@ const styles = `
     margin-bottom: 0.75rem;
   }
 
-  .bonus-content .btn {
+  .jo17flneep0x .gcjfsps7iwou {
     margin-top: auto;
     border-radius: 0.5rem;
   }
 
   /* Custom Content Section */
-  .content-section {
+  .jztj4tzov142 {
     padding: 2rem 0;
     background: var(--background);
   }
 
-  .content-wrapper {
+  .f3uiul6wjb4d {
     max-width: none;
     margin: 0 auto;
-    padding: 0 2rem; /* aligned with .slots-grid / .bonuses-grid */
+    padding: 0 2rem; /* aligned with .f8frbfkxtb70 / .rotdhozy576h */
     color: var(--foreground);
     line-height: 1.5;
     font-size: 1rem;
   }
 
-  .content-wrapper h1, .content-wrapper h2, .content-wrapper h3, .content-wrapper h4 {
+  .f3uiul6wjb4d h1, .f3uiul6wjb4d h2, .f3uiul6wjb4d h3, .f3uiul6wjb4d h4 {
     line-height: 1.25;
     color: var(--primary);
     margin: 1.5rem 0 0.75rem;
@@ -718,11 +718,11 @@ const styles = `
     text-align: center;
   }
 
-  .content-wrapper h1 { font-size: 2.5rem; }
-  .content-wrapper h2 { font-size: 2rem; }
-  .content-wrapper h3 { font-size: 1.5rem; }
+  .f3uiul6wjb4d h1 { font-size: 2.5rem; }
+  .f3uiul6wjb4d h2 { font-size: 2rem; }
+  .f3uiul6wjb4d h3 { font-size: 1.5rem; }
 
-  .content-wrapper p {
+  .f3uiul6wjb4d p {
     margin-bottom: 1rem;
     color: var(--muted-foreground);
     line-height: 1.5;
@@ -730,16 +730,16 @@ const styles = `
     font-weight: 200;
   }
 
-  .content-wrapper a {
+  .f3uiul6wjb4d a {
     color: var(--button-bg);
     text-decoration: underline;
   }
 
-  .content-wrapper a:hover {
+  .f3uiul6wjb4d a:hover {
     opacity: 0.8;
   }
 
-  .content-wrapper img {
+  .f3uiul6wjb4d img {
     display: block;
     max-width: 100%;
     height: auto;
@@ -747,13 +747,13 @@ const styles = `
     border-radius: 0.5rem;
   }
 
-  .content-wrapper ul, .content-wrapper ol {
+  .f3uiul6wjb4d ul, .f3uiul6wjb4d ol {
     margin: 1rem 0;
     padding-left: 1.25rem;
     color: var(--muted-foreground);
   }
 
-  .content-wrapper table {
+  .f3uiul6wjb4d table {
     width: 100%;
     border-collapse: separate;
     border-spacing: 0;
@@ -763,7 +763,7 @@ const styles = `
     overflow: hidden;
   }
 
-  .content-wrapper thead th {
+  .f3uiul6wjb4d thead th {
     background: var(--secondary);
     color: var(--primary);
     text-align: left;
@@ -773,7 +773,7 @@ const styles = `
     padding: 1rem;
   }
 
-  .content-wrapper tbody td {
+  .f3uiul6wjb4d tbody td {
     color: var(--muted-foreground);
     font-size: 1.05rem;
     line-height: 1.45;
@@ -782,15 +782,15 @@ const styles = `
     transition: background-color 0.2s ease;
   }
 
-  .content-wrapper thead tr {
+  .f3uiul6wjb4d thead tr {
     border-bottom: 1px solid var(--border);
   }
 
-  .content-wrapper tbody tr:not(:last-child) td {
+  .f3uiul6wjb4d tbody tr:not(:last-child) td {
     border-bottom: 1px solid var(--border);
   }
 
-  .content-wrapper tbody tr:hover td {
+  .f3uiul6wjb4d tbody tr:hover td {
     background: var(--secondary);
     box-shadow: inset 0 0 0 9999px rgba(255, 255, 255, 0.06);
     color: var(--foreground);
@@ -798,26 +798,26 @@ const styles = `
 
  
 
-  .content-wrapper li {
+  .f3uiul6wjb4d li {
     margin-bottom: 0.25rem;
   }
 
-  .content-wrapper blockquote {
+  .f3uiul6wjb4d blockquote {
     border-left: 4px solid var(--primary);
     padding-left: 1.5rem;
     margin: 1.5rem 0;
     font-style: italic;
     color: var(--muted-foreground);
   }
-  .faq-section {
+  .vxcs01r99luy {
     padding: 0 0 4rem 0;
     background: var(--background);
   }
-  .faq-section .content-wrapper{
+  .vxcs01r99luy .f3uiul6wjb4d{
     line-height: unset;
   } 
   
-  .faq-title {
+  .xid7yrky5tfs {
     line-height: 1.25;
     font-size: 2rem;
     font-weight: 700;
@@ -825,13 +825,13 @@ const styles = `
     text-align: center;
   }
   
-  .faq-list {
+  .hx58vjzs2vpe {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
   }
   
-  .faq-item {
+  .nrzxi1xgafhe {
     background: var(--card);
     border-radius: 1.75rem;
     padding: 1rem;
@@ -840,7 +840,7 @@ const styles = `
     transition: all 0.3s ease;
   }
   
-  .faq-question {
+  .kkm1e5kqbhmi {
     font-size: 1.125rem;
     font-weight: 700;
     color: var(--primary);
@@ -851,11 +851,11 @@ const styles = `
     transition: background 0.3s ease;
   }
   
-  .faq-question:hover {
+  .kkm1e5kqbhmi:hover {
     background-color: var(--secondary);
   }
   
-  .faq-answer {
+  .gtjcf2iwur1z {
     padding: 0; 
     color: var(--muted-foreground);
     line-height: 1.6;
@@ -866,24 +866,24 @@ const styles = `
     max-height: 1000px; 
   }
   
-  .faq-answer.open {
+  .gtjcf2iwur1z.gr1cqnd9sc1l {
     height: auto;
     opacity: 1;
   }
   
-  .faq-toggle-icon {
+  .hsd38fxyua7r {
     display: flex;
     margin-left: 1rem;
     transition: transform 0.3s ease;
   }
   
-  .faq-toggle-icon svg {
+  .hsd38fxyua7r svg {
     transition: transform 0.3s ease;
   }
   
   
   
-  .faq-toggle-icon.open {
+  .hsd38fxyua7r.gr1cqnd9sc1l {
     transform: rotate(180deg); 
   }
 
@@ -895,13 +895,13 @@ const styles = `
     padding: 2rem 0 7rem 0;
   }
 
-  .footer-content {
+  .kqkowa4abibv {
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
   }
 
-  .footer-top {
+  .ko1ye9gmlk1r {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -909,14 +909,14 @@ const styles = `
     gap: 1.5rem;
   }
 
-  .footer-certifications {
+  .xjhquflpty8u {
     display: flex;
     align-items: center;
     gap: 1.5rem;
     flex-wrap: wrap;
   }
 
-  .cert-item {
+  .wkk6dw1c5awk {
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -924,25 +924,25 @@ const styles = `
     font-size: 0.875rem;
   }
 
-  .footer-certification-link {
+  .z5mjnmkhb5ob {
     display: flex;
     align-items: center;
     line-height: 0;
     transition: opacity 0.2s ease;
   }
 
-  .footer-certification-link:hover {
+  .z5mjnmkhb5ob:hover {
     opacity: 0.8;
   }
 
-  .footer-certification-image {
+  .dtzgon07ayov {
     display: block;
     max-width: 160px;
     max-height: 42px;
     object-fit: contain;
   }
 
-  .age-badge {
+  .hyfssm49b5op {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -955,30 +955,30 @@ const styles = `
     font-size: 0.875rem;
   }
 
-  .footer-links {
+  .bu876jbv55ft {
     display: flex;
     align-items: center;
     gap: 1.5rem;
     flex-wrap: wrap;
   }
 
-  .footer-link {
+  .ct2y0oj6om3c {
     color: var(--muted-foreground);
     text-decoration: none;
     font-size: 0.875rem;
     transition: color 0.3s;
   }
 
-  .footer-link:hover {
+  .ct2y0oj6om3c:hover {
     color: var(--primary);
   }
   
-  .footer-menu-item {
+  .ix4oiucb2760 {
     position: relative;
     list-style-type: none;
   }
 
-  .footer-submenu {
+  .i65ix5vjglfw {
     position: absolute;
     top: 100%;
     left: 0;
@@ -995,13 +995,13 @@ const styles = `
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
   }
 
-  .footer-menu-item:hover .footer-submenu {
+  .ix4oiucb2760:hover .i65ix5vjglfw {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
   }
 
-  .footer-submenu a {
+  .i65ix5vjglfw a {
     display: block;
     color: var(--muted-foreground);
     text-decoration: none;
@@ -1010,24 +1010,24 @@ const styles = `
     white-space: nowrap;
   }
 
-  .footer-submenu a:hover {
+  .i65ix5vjglfw a:hover {
     background: var(--accent);
     color: var(--primary);
   }
 
-  .footer-bottom {
+  .sco4ba19a5yz {
     padding-top: 1.5rem;
     border-top: 1px solid var(--border);
     text-align: center;
   }
 
-  .footer-copyright {
+  .wne84c7xt6z1 {
     color: var(--muted-foreground);
     font-size: 0.875rem;
   }
 
   /* Bonus Popup */
-  .bonus-popup {
+  .ogt5sa4bo6n8 {
     position: fixed;
     bottom: 0;
     left: 0;
@@ -1039,7 +1039,7 @@ const styles = `
     animation: slideUp 0.3s ease-out;
   }
 
-  .bonus-popup.hidden {
+  .ogt5sa4bo6n8.olo0meywrhyx {
     display: none;
   }
 
@@ -1052,7 +1052,7 @@ const styles = `
     }
   }
 
-  .popup-content {
+  .tec8wf0fo2hm {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1060,7 +1060,7 @@ const styles = `
     gap: 1rem;
   }
 
-  .popup-text {
+  .y7mvybdplybt {
     font-size: 1.125rem;
     font-weight: 700;
     color: var(--primary);
@@ -1068,13 +1068,13 @@ const styles = `
     text-align: center;
   }
 
-  .popup-buttons {
+  .lmsinyy7trw3 {
     display: flex;
     align-items: center;
     gap: 0.5rem;
   }
 
-  .btn-close {
+  .i4rcsqf3wuqg {
     padding: 0.25rem;
     color: var(--muted-foreground);
     background: transparent;
@@ -1083,7 +1083,7 @@ const styles = `
     transition: color 0.3s;
   }
 
-  .btn-close:hover {
+  .i4rcsqf3wuqg:hover {
     color: var(--foreground);
   }
 
@@ -1127,16 +1127,16 @@ const styles = `
 
   /* Tablets: slots 2 per row instead of 3+1 */
   @media (max-width: 1100px) {
-    .slots-grid { grid-template-columns: repeat(2, 1fr); }
+    .f8frbfkxtb70 { grid-template-columns: repeat(2, 1fr); }
   }
 
   /* Mobile: side paddings halved */
   @media (max-width: 768px) {
-    .container { padding: 0 0.5rem; }
-    .slots-grid, .bonuses-grid, .content-wrapper { padding: 0 1rem; }
-    .hero-background { padding: 1.5rem 0.75rem; }
-    .slider-btn-left { left: -0.5rem; }
-    .slider-btn-right { right: -0.5rem; }
+    .jgpd94zrkdy8 { padding: 0 0.5rem; }
+    .f8frbfkxtb70, .rotdhozy576h, .f3uiul6wjb4d { padding: 0 1rem; }
+    .xxcbp53situa { padding: 1.5rem 0.75rem; }
+    .uo0xtkb0bwi4 { left: -0.5rem; }
+    .xgu7xu214h91 { right: -0.5rem; }
   }
 
   @media (max-width: 768px) {
@@ -1158,7 +1158,7 @@ const styles = `
       margin-top: 150px;
     }
 
-    .header-content {
+    .nqfy06fmtxch {
       position: relative;
       flex-direction: column;
       justify-content: center;
@@ -1166,17 +1166,17 @@ const styles = `
       padding: 1rem 3.25rem 1rem;
     }
 
-    .header-content .logo {
+    .nqfy06fmtxch .thg3phiv4c4s {
       justify-content: center;
     }
 
-    .header-buttons {
+    .mo18wincxiyz {
       justify-content: center;
       flex-wrap: wrap;
       order: 2;
     }
 
-    .burger-button {
+    .w381yadkexzv {
       display: flex;
       position: absolute;
       top: 1rem;
@@ -1184,7 +1184,7 @@ const styles = `
       z-index: 1001;
     }
 
-    .nav-bar {
+    .rmxs65qu9u4m {
       position: fixed;
       top: 0;
       right: -100%;
@@ -1203,7 +1203,7 @@ const styles = `
       overflow-y: auto;
     }
 
-    .nav-bar::before {
+    .rmxs65qu9u4m::before {
       content: '';
       position: absolute;
       inset: 0;
@@ -1211,18 +1211,18 @@ const styles = `
       z-index: -1;
     }
 
-    .nav-bar.open {
+    .rmxs65qu9u4m.gr1cqnd9sc1l {
       right: 0;
     }
 
-    .nav-close {
+    .pyfr1ju4utq8 {
       display: flex;
       position: absolute;
       top: 1rem;
       right: 1rem;
     }
 
-    .nav-content {
+    .at8kehj0f1vo {
       flex-direction: column;
       align-items: flex-start;
       justify-content: flex-start;
@@ -1233,16 +1233,16 @@ const styles = `
       background: color-mix(in srgb, var(--secondary) 92%, #000);
     }
 
-    .menu-item {
+    .rumt78cymhix {
       width: 100%;
     }
 
-    .nav-link {
+    .mdez9yu03j7h {
       width: 100%;
       font-size: 1.05rem;
     }
 
-    .submenu {
+    .yryv0orlym8e {
       position: static;
       min-width: 0;
       margin-top: 0.5rem;
@@ -1256,74 +1256,74 @@ const styles = `
       transform: none;
     }
 
-    .hero-title {
+    .wdl7888b1tex {
       font-size: 2.5rem;
     }
 
-    .hero-section {
+    .gf2t35pg7vm5 {
       padding: 2rem 1rem;
     }
 
-    .slots-grid {
+    .f8frbfkxtb70 {
       grid-template-columns: repeat(2, 1fr);
     }
 
-    .bonuses-grid {
+    .rotdhozy576h {
       grid-template-columns: 1fr;
     }
-    .bonus-card {
+    .i2w20j8w8igk {
       min-height: 220px;
       border-radius: 0.75rem;
     }
-    .bonus-header {
+    .ljb0dbg5lc70 {
       border-radius: 0.75rem 0.75rem 0 0;
     }
-    .bonus-content {
+    .jo17flneep0x {
       border-radius: 0 0 0.75rem 0.75rem;
     }
-    .popup-content{
+    .tec8wf0fo2hm{
       padding: 1rem 0;
     }
-    .popup-content .logo-image{
+    .tec8wf0fo2hm .vroih9ahmzra{
       height: 30px;
     }
-    .popup-text {
+    .y7mvybdplybt {
       font-size: 0.775rem;
     }
-    .popup-content .btn{
+    .tec8wf0fo2hm .gcjfsps7iwou{
       font-size: 0.75rem;
     } 
     
-      .content-wrapper table {
+      .f3uiul6wjb4d table {
     overflow-x: auto;
     white-space: nowrap;
     display: block;
     text-align:left;
   }
-  .content-wrapper td, .content-wrapper th {
+  .f3uiul6wjb4d td, .f3uiul6wjb4d th {
     width: 1%;
   }
 
-    .header-buttons .btn {
+    .mo18wincxiyz .gcjfsps7iwou {
       padding: 0.375rem 1rem;
       font-size: 0.875rem;
     }
 
-    .content-wrapper {
+    .f3uiul6wjb4d {
       font-size: 1rem;
     }
 
-    .content-wrapper img {
+    .f3uiul6wjb4d img {
       float: none !important;
       margin: 1.25rem auto !important;
       max-width: 100%;
       height: auto;
     }
 
-    .faq-list, .section-title{
+    .hx58vjzs2vpe, .okzrnktoy652{
       width: 100%;
     }
-    .faq-section .container{
+    .vxcs01r99luy .jgpd94zrkdy8{
       flex-direction: column;
     }
   }
@@ -1557,17 +1557,17 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
 
       <header>
-        <div className="container">
-          <div className="header-content">
-            <div className="logo">
+        <div className="jgpd94zrkdy8">
+          <div className="nqfy06fmtxch">
+            <div className="thg3phiv4c4s">
               <a href={normalizeUrl(urlSite)}>
-                <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="logo-image"/>
+                <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="vroih9ahmzra"/>
               </a>
             </div>
-            <nav className={`nav-bar ${isMobileMenuOpen ? 'open' : ''}`}>
+            <nav className={`rmxs65qu9u4m ${isMobileMenuOpen ? 'gr1cqnd9sc1l' : ''}`}>
               <button
                   type="button"
-                  className="nav-close"
+                  className="pyfr1ju4utq8"
                   aria-label="Close menu"
                   onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -1575,21 +1575,21 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
                 </svg>
               </button>
-              <ul className="nav-content">
+              <ul className="at8kehj0f1vo">
                 {data.header_menu && data.header_menu.length > 0 ? (
                     data.header_menu.map((item, index) => (
-                        <li key={item.id || index} className="menu-item">
+                        <li key={item.id || index} className="rumt78cymhix">
                           <a
                               href={item.link && item.link.trim() ? item.link : redirectLink}
-                              className="nav-link"
+                              className="mdez9yu03j7h"
                           >
                             {item.label}
                             {item.submenu && item.submenu.length > 0 && (
-                                <span className="menu-arrow">▼</span>
+                                <span className="zno7qct207yq">▼</span>
                             )}
                           </a>
                           {item.submenu && item.submenu.length > 0 && (
-                              <div className="submenu">
+                              <div className="yryv0orlym8e">
                                 {item.submenu.map((subitem, subindex) => (
                                     <a
                                         key={subitem.id || subindex}
@@ -1604,17 +1604,17 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                     ))
                 ) : (
                     <>
-                      <li><a href="#home" className="nav-link">Home</a></li>
-                      <li><a href="#slots" className="nav-link">Slots</a></li>
-                      <li><a href="#bonuses" className="nav-link">Bonuses</a></li>
+                      <li><a href="#home" className="mdez9yu03j7h">Home</a></li>
+                      <li><a href="#slots" className="mdez9yu03j7h">Slots</a></li>
+                      <li><a href="#bonuses" className="mdez9yu03j7h">Bonuses</a></li>
                     </>
                 )}
               </ul>
             </nav>
-            <div className="header-buttons">
+            <div className="mo18wincxiyz">
               {loginText && (
                   <button
-                      className="btn btn-outline"
+                      className="gcjfsps7iwou tlngn7c0e92z"
                       onClick={() => {
                         const link = redirectLink ? redirectLink : '/';
                         window.location.href = link;
@@ -1626,7 +1626,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
               {registerText && (
                   <button
-                      className="btn btn-primary"
+                      className="gcjfsps7iwou mxkefosta2o0"
                       onClick={() => {
                         const link = redirectLink ? redirectLink : '/';
                         window.location.href = link;
@@ -1638,7 +1638,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
             </div>
             <button
                 type="button"
-                className="burger-button"
+                className="w381yadkexzv"
                 aria-label="Open menu"
                 aria-expanded={isMobileMenuOpen}
                 onClick={() => setIsMobileMenuOpen(true)}
@@ -1652,12 +1652,12 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
       </header>
 
       {showBreadcrumbs && (
-          <section className="breadcrumbs-section" aria-label="Breadcrumb">
-            <div className="container">
-              <nav className="breadcrumbs">
+          <section className="yrz4csol7tkc" aria-label="Breadcrumb">
+            <div className="jgpd94zrkdy8">
+              <nav className="l6e5b4pc99pf">
                 <a href="/">{homeBreadcrumbName}</a>
-                <span className="breadcrumbs-separator">{'\u00bb'}</span>
-                <span className="breadcrumbs-current">{currentPageTitle}</span>
+                <span className="aiclsopeybau">{'\u00bb'}</span>
+                <span className="hh08wbc0d3nn">{currentPageTitle}</span>
               </nav>
             </div>
           </section>
@@ -1666,30 +1666,30 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
       {/* Hero Banner */}
       <section
           id="home"
-          className="hero-section"
+          className="gf2t35pg7vm5"
           style={{
             backgroundImage: backgroundImage
                 ? `url(${backgroundImage})`
                 : `linear-gradient(135deg, var(--secondary) 0%, var(--background) 100%)`,
           }}
       >
-        <div className="header__gradient"></div>
-        <div className="hero-bg"></div>
-        <div className="hero-overlay"></div>
-        <div className="container">
-          <div className="hero-content">
-            {heroBadge && <span className="hero-badge">{heroBadge}</span>}
-            <div className="hero-background">
-              <h1 className="hero-title">
-                <span className="hero-accent">{heroTitle}</span>
+        <div className="uffjqndq2en0"></div>
+        <div className="xqa5vx2h5z79"></div>
+        <div className="xx22hz0y1oyd"></div>
+        <div className="jgpd94zrkdy8">
+          <div className="p5ltb43wwdsh">
+            {heroBadge && <span className="td1c1okoaypp">{heroBadge}</span>}
+            <div className="xxcbp53situa">
+              <h1 className="wdl7888b1tex">
+                <span className="jzf5se4f571m">{heroTitle}</span>
               </h1>
-              <p className="hero-subtitle">{heroSubtitle}</p>
-              <p className="hero-description">
+              <p className="momrugsomqoq">{heroSubtitle}</p>
+              <p className="gayc5k5zidco">
                 {data.tagline || 'Start your winning journey today with the best welcome offer in online gaming!'}
               </p>
             </div>
             <button
-                className="btn btn-primary btn-lg btn-hero color-main-btn"
+                className="gcjfsps7iwou mxkefosta2o0 kl1ws7hflv1f yda7m724aisr gsdj66txonus"
                 onClick={() => {
                   const link = redirectLink ? redirectLink : '/';
                   window.location.href = link;
@@ -1705,9 +1705,9 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
       {/* Custom Content Section */}
       {processedContent && (
-          <section className="content-section">
-            <div className="container">
-              <div className="content-wrapper" dangerouslySetInnerHTML={{ __html: processedContent }} />
+          <section className="jztj4tzov142">
+            <div className="jgpd94zrkdy8">
+              <div className="f3uiul6wjb4d" dangerouslySetInnerHTML={{ __html: processedContent }} />
             </div>
           </section>
       )}
@@ -1715,11 +1715,11 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
       {/* FAQ */}
       {faqs.length > 0 && (
-          <section id="faq" className="faq-section">
-            <div className="container">
-              <div className="content-wrapper">
-                <h2 className="faq-title">{faqTitle}</h2>
-                <div className="faq-list">
+          <section id="faq" className="vxcs01r99luy">
+            <div className="jgpd94zrkdy8">
+              <div className="f3uiul6wjb4d">
+                <h2 className="xid7yrky5tfs">{faqTitle}</h2>
+                <div className="hx58vjzs2vpe">
                   {faqs.map((item, index) => {
                     const [isOpen, setIsOpen] = useState(false);
                     const toggleAnswer = () => {
@@ -1727,10 +1727,10 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                     };
 
                     return (
-                        <div key={item.id || index} className="faq-item">
-                          <div className="faq-question" onClick={toggleAnswer}>
+                        <div key={item.id || index} className="nrzxi1xgafhe">
+                          <div className="kkm1e5kqbhmi" onClick={toggleAnswer}>
                             {item.question}
-                            <span className={`faq-toggle-icon ${isOpen ? 'open' : ''}`}>
+                            <span className={`hsd38fxyua7r ${isOpen ? 'gr1cqnd9sc1l' : ''}`}>
                     {isOpen ? (
                         <svg
                             xmlns="http://www.w3.org/2000/svg"
@@ -1742,7 +1742,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
-                            className="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"
+                            className="zvqqotx2kgml l5xbbi7fzuiq nkcjpa3y29gr sxwp4apq2e2n z7q40dqq0308 i3c9pzblzuxl kryv4htursq8"
                         >
                           <path d="m6 9 6 6 6-6"></path>
                         </svg>
@@ -1757,14 +1757,14 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
-                            className="lucide lucide-chevron-down h-4 w-4 shrink-0 transition-transform duration-200"
+                            className="zvqqotx2kgml l5xbbi7fzuiq nkcjpa3y29gr sxwp4apq2e2n z7q40dqq0308 i3c9pzblzuxl kryv4htursq8"
                         >
                           <path d="m6 9 6 6 6-6"></path>
                         </svg>
                     )}
                   </span>
                           </div>
-                          <div className={`faq-answer ${isOpen ? 'open' : ''}`}>{item.answer}</div>
+                          <div className={`gtjcf2iwur1z ${isOpen ? 'gr1cqnd9sc1l' : ''}`}>{item.answer}</div>
                         </div>
                     );
                   })}
@@ -1776,57 +1776,57 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
 
       {/* Footer */}
       <footer>
-        <div className="container">
-          <div className="footer-content">
-            <div className="footer-top">
-              <div className="logo">
+        <div className="jgpd94zrkdy8">
+          <div className="kqkowa4abibv">
+            <div className="ko1ye9gmlk1r">
+              <div className="thg3phiv4c4s">
                 <a href={normalizeUrl(urlSite)}>
-                  <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="logo-image"/>
+                  <img src={getMediaUrl(data.logo)} alt={getMediaAlt(data.logo, siteName)} className="vroih9ahmzra"/>
                 </a>
               </div>
 
-              <div className="footer-certifications">
+              <div className="xjhquflpty8u">
                 {footerImages.length > 0 ? (
                     footerImages.map((item, index) => (
                         <a
                             key={item.id || index}
                             href={item.link || '#'}
-                            className="footer-certification-link"
+                            className="z5mjnmkhb5ob"
                             target="_blank"
                             rel="nofollow"
                         >
                           <img
                               src={item.imageUrl}
                               alt={item.imageAlt}
-                              className="footer-certification-image"
+                              className="dtzgon07ayov"
                           />
                         </a>
                     ))
                 ) : (
                     <>
-                      <div className="cert-item">
+                      <div className="wkk6dw1c5awk">
                         <svg width="32" height="32" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                         </svg>
                         <span>FairPlay</span>
                       </div>
-                      <div className="age-badge">18+</div>
+                      <div className="hyfssm49b5op">18+</div>
                     </>
                 )}
               </div>
 
-              <div className="footer-links">
+              <div className="bu876jbv55ft">
                 {data.footer_menu && data.footer_menu.length > 0 && (
                     data.footer_menu.map((item, index) => (
-                        <div key={item.id || index} className="footer-menu-item">
+                        <div key={item.id || index} className="ix4oiucb2760">
                           <a
                               href={item.link && item.link.trim() ? item.link : redirectLink}
-                              className="footer-link"
+                              className="ct2y0oj6om3c"
                           >
                             {item.label}
                           </a>
                           {item.submenu && item.submenu.length > 0 && (
-                              <div className="footer-submenu">
+                              <div className="i65ix5vjglfw">
                                 {item.submenu.map((subitem, subindex) => (
                                     <a
                                         key={subitem.id || subindex}
@@ -1843,8 +1843,8 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
               </div>
             </div>
 
-            <div className="footer-bottom">
-              <p className="footer-copyright">
+            <div className="sco4ba19a5yz">
+              <p className="wne84c7xt6z1">
                 {data.footer_text ||
                     `© ${year}. All rights reserved. ${siteName} Casino.`}
               </p>
@@ -1853,23 +1853,23 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
         </div>
       </footer>
 
-      <div className={`bonus-popup ${showPopup ? '' : 'hidden'}`}>
-        <div className="container">
-          <div className="popup-content">
+      <div className={`ogt5sa4bo6n8 ${showPopup ? '' : 'olo0meywrhyx'}`}>
+        <div className="jgpd94zrkdy8">
+          <div className="tec8wf0fo2hm">
             {getMediaUrl(data.popup_logo) && (
-                <div className="logo">
+                <div className="thg3phiv4c4s">
                   <img
                       src={getMediaUrl(data.popup_logo)}
                       alt={getMediaAlt(data.popup_logo, 'Logo')}
-                      className="logo-image"
+                      className="vroih9ahmzra"
                   />
                 </div>
             )}
-            <div className="popup-text">{popupText}</div>
+            <div className="y7mvybdplybt">{popupText}</div>
 
-            <div className="popup-buttons">
+            <div className="lmsinyy7trw3">
               <button
-                  className="btn btn-primary color-main-btn"
+                  className="gcjfsps7iwou mxkefosta2o0 gsdj66txonus"
                   onClick={() => {
                     const link = redirectLink ? redirectLink : '/';
                     window.location.href = link;
@@ -1878,7 +1878,7 @@ export default function LandingTemplate({ page, site }: { page: PageData; site: 
                 {getBonusBtn}
               </button>
               <button
-                  className="btn-close"
+                  className="i4rcsqf3wuqg"
                   onClick={() => {
                     setShowPopup(false)
                     setIsPopupDismissed(true)

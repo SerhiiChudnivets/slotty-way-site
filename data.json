@@ -240,7 +240,7 @@
   },
   "seo_description": "Odkryj Slottyway – najlepsze sloty, gry stołowe i kasyno na żywo w jednym miejscu. Slottyway bonus powitalny czeka od pierwszego depozytu. Dołącz teraz!",
   "redirect_site": null,
-  "class_salt": null,
+  "class_salt": "8311fce2c0e1fcf282c2db4d6dd74d28",
   "hero_title": "Slottyway Casino",
   "hero_subtitle": "Bonus Powitalny w kasynie",
   "hero_badge": "Najlepsze Kasyno Online: Bonus Powitalny, Turnieje VIP i Płatności w Złotych",
@@ -383,8 +383,8 @@
     }
   ],
   "url": "slotty-way.site",
-  "_generated_at": "2026-12-14T15:21:36.745Z",
+  "_generated_at": "2026-12-14T15:33:09.483Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T15:21:39.426Z",
-  "_deploy_trigger": "fj1seo"
+  "_last_deploy": "2026-12-14T15:33:10.846Z",
+  "_deploy_trigger": "sqo11i"
 }
